@@ -26,3 +26,4 @@ Remember, Custom Shaders only work with the donotreplace material
   * Window Shader 3 - Exact same as Window Shader Distance but supports transparency
   * Glow In The Dark Shader - Glows ONLY under shadows and when the Ambient Light is turned off
   * Heat Treated Metal Shader - makes the exhaust look blue
+  * Animated Sprite Shader - Similar to the Sprite Emission Shader thoughit's multiple sprites in one sheet that animates in a loop with emission support
