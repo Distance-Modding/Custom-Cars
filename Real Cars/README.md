@@ -63,6 +63,7 @@
   * Chevy SS
   * VW Beetle (Chic-Haven Rush)
   * Grave Digger (Not Monster Truck Mode Compatable)
+  * Tesla Roadster
 </details>
 <details>
   <summary>Lewis Madilton Cars</summary>
