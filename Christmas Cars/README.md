@@ -24,4 +24,5 @@ mainly cars made for the holidays :) (and DAC Events)
   * Shicane's Lexus IS-300
   * Dodge Challenger
   * Deora II
+  * Sprocket
 </details>
