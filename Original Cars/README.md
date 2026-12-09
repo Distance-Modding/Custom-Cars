@@ -46,6 +46,10 @@ Corruptor by Backgrounds' & [Nico](https://github.com/larnin/CustomCar/)
 * Sunchipp's Rat-Rod Birthday Livery
 * Kairos (First Custom Car With Animated Wheels)
 * Hellhorn
+* Sprocket
+* Sprocket Milspec
+* Sprocket Airforce
+* Sprocket Fleet
 </details>
 <details>
   <summary>Other Cars</summary>
