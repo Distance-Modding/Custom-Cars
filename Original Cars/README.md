@@ -50,6 +50,7 @@ Corruptor by Backgrounds' & [Nico](https://github.com/larnin/CustomCar/)
 * Sprocket Milspec
 * Sprocket Airforce
 * Sprocket Fleet
+* R.I.O.T
 </details>
 <details>
   <summary>Other Cars</summary>
