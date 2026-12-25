@@ -51,6 +51,7 @@ Corruptor by Backgrounds' & [Nico](https://github.com/larnin/CustomCar/)
 * Sprocket Airforce
 * Sprocket Fleet
 * R.I.O.T
+* Bacorn Robotics R.I.O.T
 </details>
 <details>
   <summary>Other Cars</summary>
