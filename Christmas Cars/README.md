@@ -25,4 +25,5 @@ mainly cars made for the holidays :) (and DAC Events)
   * Dodge Challenger
   * Deora II
   * Sprocket
+  * R.I.O.T
 </details>
